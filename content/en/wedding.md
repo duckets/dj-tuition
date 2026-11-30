@@ -20,7 +20,7 @@ Whether you've had previous music experience, or are an absolute beginner, I can
 You'll learn how to use the equipment to mix tunes together, using all the tricks of the trade that make it as easy as possible. I'll help you curate and rehearse your set, and make recommendations and set cautiously achievable goals so that you're confident and ready.
 
 
- <div class="embedsocial-hashtag" data-ref="d27d17f84e2f56d8b517b10f54ab25ee3c3ab12c"> <a class="feed-powered-by-es feed-powered-by-es-feed-img es-widget-branding" href="https://embedsocial.com/google-reviews-widget/" target="_blank" title="Embed Google reviews" > <img src="https://embedsocial.com/cdn/icon/embedsocial-logo.webp" alt="EmbedSocial"> <div class="es-widget-branding-text">Embed Google reviews</div> </a> </div> <script> (function(d, s, id) { var js; if (d.getElementById(id)) {return;} js = d.createElement(s); js.id = id; js.src = "https://embedsocial.com/cdn/ht.js"; d.getElementsByTagName("head")[0].appendChild(js); }(document, "script", "EmbedSocialHashtagScript")); </script> 
+<div id="featurable-8ac20564-9259-4cf5-aeba-b10f5109dca6" data-featurable-async ></div><script src="https://featurable.com/assets/bundle.js" defer charset="UTF-8"></script>
 
 
 
