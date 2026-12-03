@@ -1,5 +1,5 @@
 ---
-title: "Testimonials and recommendations"
+title: "Brighton DJ Tuition"
 header_menu_title: "Testimonials"
 navigation_menu_title: "Testimonials"
 weight: 2
@@ -42,6 +42,7 @@ Siobhan
 *"Ben is a great teacher; very chill and friendly, and happy to let your curiosity lead the session. [...] it's really nice to be in a creative environment where there's no one "right" way to learn"*
 
 ---
+### Read my google reviews:
 
 <div id="featurable-8ac20564-9259-4cf5-aeba-b10f5109dca6" data-featurable-async ></div><script src="https://featurable.com/assets/bundle.js" defer charset="UTF-8"></script>
 
