@@ -20,7 +20,7 @@ There are three broad tiers of gear, and which one makes sense for you depends o
 
 These are the most affordable way in, and the best choice if you're not yet sure how serious you'll get. They connect to a laptop via USB and rely on software (rekordbox or Serato) to do the actual track playback and mixing.
 
-**DDJ-FLX4**: \~£299 A compact 2-channel unit with a simple, uncluttered layout. The successor to the DDJ-400. Great if you just want to learn the basics without being overwhelmed by buttons. Downside: only 2 channels and a smaller feature set, so you'll likely outgrow it if you get serious.
+**DDJ-FLX4**: \~£299 A compact 2-channel unit with a simple, uncluttered layout. The successor to the DDJ-400. Great if you just want to learn the basics without being overwhelmed by buttons. Because it's powered by a laptop it still has quite a large feature set. Portable, good for taking to house parties or small gigs. Downside: only 2 channels and a smaller feature set, so if you reach the point where you want to play in venues with pro gear, you might end up wanting something more similar at home.
 
 **DDJ-FLX6**: \~£649 A 4-channel step up with a club-style layout that closely mirrors a real CDJ/mixer setup, so skills transfer well later. Comes with some of the latest pioneer features (Merge FX, Jog Cutter). A great "buy once" option if you're fairly confident you'll stick with DJing.
 
