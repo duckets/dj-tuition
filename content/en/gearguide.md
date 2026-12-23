@@ -4,15 +4,15 @@ title: "A Beginner's Guide to Pioneer/AlphaTheta DJ Gear"
 
 **From [BrightonDJTuition.com](http://brightondjtuition.com)**
 
-*Note: Pioneer DJ's hardware division now operates under the name AlphaTheta, though "Pioneer DJ" still appears on many products and boxes. Prices below are approximate UK retail prices in GBP and will vary by retailer and promotions.*
+This is a basic guide for comparing which Pioneer/AlphaTheta gear to buy. I've written this mainly for my DJ Tuition students to understand the various levels of gear Pioneer offer and what they are suitable for. Other brands of DJ gear are available of course!
 
-There are three broad tiers of gear, and which one makes sense for you depends on budget, how serious you are about DJing, and whether you want a setup that mirrors what you'll find in actual clubs.
+Broadly, DJ equipment can be split into three tiers. Which tier makes sense for you depends on budget, how serious you are about DJing, and whether you want a setup that mirrors what you'll find in actual clubs.
 
 | Tier | What it is | Typical price range |
 | ----- | ----- | ----- |
-| **Controllers** | Small hardware unit \+ laptop running DJ software | \~£280 \- £1,400 |
-| **All-in-one systems** | Standalone unit, no laptop required, club-inspired layout | \~£1,000 \- £3,150 |
-| **Pro club gear** | Separate players \+ mixer, same as real venues | \~£6,800 \- £8,000+ for a full setup |
+| **1. Controllers** | Small hardware unit \+ laptop running DJ software | \~£280 \- £1,400 |
+| **2. All-in-one systems** | Standalone unit, no laptop required, club-inspired layout | \~£1,000 \- £3,150 |
+| **3. Pro club gear** | Separate players \+ mixer, same as real venues | \~£6,800 \- £8,000+ for a full setup |
 
 ---
 
@@ -73,3 +73,4 @@ This is what you'll find in most professional clubs and festivals: individual me
 * **Want the closest thing to "real club gear" in one box:** XDJ-AZ  
 * **Serious about performing in actual venues, budget isn't the main constraint:** CDJ-3000X pair \+ DJM-A9
 
+*Note: Pioneer DJ's hardware division now operates under the name AlphaTheta, though "Pioneer DJ" still appears on many products and boxes. Prices below are approximate UK retail prices in GBP and will vary by retailer and promotions.*
